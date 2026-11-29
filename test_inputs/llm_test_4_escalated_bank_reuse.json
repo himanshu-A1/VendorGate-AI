@@ -1,0 +1,40 @@
+{
+  "legal_name": "Initech Solutionz LLC",
+  "country": "US",
+  "entity_type": "llc",
+  "tax_id": "91-6620481",
+  "currency": "USD",
+  "contact_name": "Sam Cole",
+  "contact_email": "billing@initech-pay.com",
+  "address": {
+    "street": "12 Market St",
+    "city": "Boston",
+    "postal_code": "02109",
+    "country": "US",
+    "state": "MA"
+  },
+  "bank": {
+    "bank_name": "JPMorgan Chase",
+    "account_holder": "Initech Solutionz LLC",
+    "routing_number": "021000021",
+    "account_number": "000123456789"
+  },
+  "documents": [
+    {
+      "type": "w9",
+      "filename": "w9.pdf",
+      "extracted": {
+        "legal_name": "Initech Solutionz LLC",
+        "tax_id": "91-6620481"
+      }
+    },
+    {
+      "type": "bank_letter",
+      "filename": "bank_letter.pdf",
+      "extracted": {
+        "account_holder": "Initech Solutionz LLC",
+        "account_number": "000123456789"
+      }
+    }
+  ]
+}

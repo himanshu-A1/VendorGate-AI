@@ -1,0 +1,30 @@
+{
+  "legal_name": "Maple Leaf Print Studio LLC",
+  "country": "US",
+  "entity_type": "llc",
+  "currency": "USD",
+  "contact_name": "Dana Whitfield",
+  "contact_email": "dana@mapleleafprint.com",
+  "address": {
+    "street": "45 Birch Lane",
+    "city": "Denver",
+    "postal_code": "80202",
+    "country": "US",
+    "state": "CO"
+  },
+  "bank": {
+    "bank_name": "Chase",
+    "account_holder": "Maple Leaf Print Studio LLC",
+    "account_number": "778899001122"
+  },
+  "documents": [
+    {
+      "type": "bank_letter",
+      "filename": "bank_letter.pdf",
+      "extracted": {
+        "account_holder": "Maple Leaf Print Studio LLC",
+        "account_number": "778899001122"
+      }
+    }
+  ]
+}

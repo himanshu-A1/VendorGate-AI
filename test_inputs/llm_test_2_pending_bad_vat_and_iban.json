@@ -1,0 +1,45 @@
+{
+  "legal_name": "Thames Valley Logistics Ltd",
+  "country": "GB",
+  "entity_type": "company",
+  "tax_id": "GB12345",
+  "currency": "GBP",
+  "contact_name": "Oliver Grant",
+  "contact_email": "accounts@thamesvalleylogistics.co.uk",
+  "address": {
+    "street": "3 Station Road",
+    "city": "Reading",
+    "postal_code": "RG1 1AA",
+    "country": "GB"
+  },
+  "bank": {
+    "bank_name": "Barclays",
+    "account_holder": "Thames Valley Logistics Limited",
+    "iban": "GB29NWBK60161331926810"
+  },
+  "documents": [
+    {
+      "type": "certificate_of_incorporation",
+      "filename": "certificate_of_incorporation.pdf",
+      "extracted": {
+        "legal_name": "Thames Valley Logistics Limited"
+      }
+    },
+    {
+      "type": "vat_certificate",
+      "filename": "vat_certificate.pdf",
+      "extracted": {
+        "legal_name": "Thames Valley Logistics Limited",
+        "tax_id": "GB12345"
+      }
+    },
+    {
+      "type": "bank_letter",
+      "filename": "bank_letter.pdf",
+      "extracted": {
+        "account_holder": "Thames Valley Logistics Limited",
+        "account_number": "GB29NWBK60161331926810"
+      }
+    }
+  ]
+}

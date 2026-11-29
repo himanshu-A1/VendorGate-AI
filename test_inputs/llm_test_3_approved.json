@@ -1,0 +1,40 @@
+{
+  "legal_name": "Cedar Ridge Consulting LLC",
+  "country": "US",
+  "entity_type": "llc",
+  "tax_id": "52-7741903",
+  "currency": "USD",
+  "contact_name": "Priya Shah",
+  "contact_email": "finance@cedarridgeconsulting.com",
+  "address": {
+    "street": "900 Congress Ave",
+    "city": "Austin",
+    "postal_code": "78701",
+    "country": "US",
+    "state": "TX"
+  },
+  "bank": {
+    "bank_name": "JPMorgan Chase",
+    "account_holder": "Cedar Ridge Consulting LLC",
+    "routing_number": "021000021",
+    "account_number": "553311997755"
+  },
+  "documents": [
+    {
+      "type": "w9",
+      "filename": "w9.pdf",
+      "extracted": {
+        "legal_name": "Cedar Ridge Consulting LLC",
+        "tax_id": "52-7741903"
+      }
+    },
+    {
+      "type": "bank_letter",
+      "filename": "bank_letter.pdf",
+      "extracted": {
+        "account_holder": "Cedar Ridge Consulting LLC",
+        "account_number": "553311997755"
+      }
+    }
+  ]
+}
